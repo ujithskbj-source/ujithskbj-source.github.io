@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ujithskbj_source.cashbook",
+        "sha256_cert_fingerprints": ["B8:17:1D:C8:F3:73:81:BB:63:8F:73:A0:AA:39:C5:07:11:D9:18:9B:A7:B4:AB:5A:B3:39:4D:BE:F8:F6:00:0A"]
+      }
+    }]
